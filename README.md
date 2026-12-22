@@ -1,8 +1,8 @@
 # Boost X — 21 December 2026
 
-![make.fun](https://make.fun/badge/boost-x-daily-20261221-2000.svg)
-![rank](https://make.fun/badge/boost-x-daily-20261221-2000/zesty-pika-87/boost-x-20261221-entry/rank.svg)
-![reward](https://make.fun/badge/boost-x-daily-20261221-2000/zesty-pika-87/boost-x-20261221-entry/reward.svg)
+[![make.fun](https://make.fun/badge/boost-x-daily-20261221-2000.svg)](https://make.fun/bounty/boost-x-daily-20261221-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261221-2000/zesty-pika-87/boost-x-20261221-entry/rank.svg)](https://make.fun/bounty/boost-x-daily-20261221-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261221-2000/zesty-pika-87/boost-x-20261221-entry/reward.svg)](https://make.fun/bounty/boost-x-daily-20261221-2000)
 
 Four quote posts from @Angellicaaa16 boosting the newest @makefunai posts,
 entered in the daily Boost X bounty on [make.fun](https://make.fun).
