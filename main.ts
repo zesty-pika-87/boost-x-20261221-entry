@@ -1,5 +1,6 @@
 // Boost X entry for 21 December 2026: hand the four quote posts to the grader.
-// The posts themselves are the entry; this program only copies their list out.
+// The posts themselves are the entry; this program only copies their list out,
+// byte for byte, so the grader reads exactly the addresses handed in.
 import { copyFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 
